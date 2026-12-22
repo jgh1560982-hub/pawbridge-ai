@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PawBridge AI — From a rescue message to a funded campaign</title>
+  <meta name="description" content="PawBridge AI — a working demo prototype for PetFinder.my - AI Fur Good. 100% synthetic data, simulated payments.">
+  <link rel="stylesheet" href="app/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23E4572E'/%3E%3Cg fill='%23fff'%3E%3Cellipse cx='32' cy='42' rx='13' ry='11'/%3E%3Cellipse cx='17' cy='30' rx='5.5' ry='7'/%3E%3Cellipse cx='26' cy='20' rx='5.5' ry='7'/%3E%3Cellipse cx='38' cy='20' rx='5.5' ry='7'/%3E%3Cellipse cx='47' cy='30' rx='5.5' ry='7'/%3E%3C/g%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="34" height="34"><g fill="#fff"><ellipse cx="32" cy="42" rx="13" ry="11"/><ellipse cx="17" cy="30" rx="5.5" ry="7"/><ellipse cx="26" cy="20" rx="5.5" ry="7"/><ellipse cx="38" cy="20" rx="5.5" ry="7"/><ellipse cx="47" cy="30" rx="5.5" ry="7"/></g></svg>
+      </div>
+      <div>
+        <div class="brand-name">PawBridge <span>AI</span></div>
+        <div class="brand-tag" data-i18n="brandTag"></div>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span class="demo-badge" data-i18n="demoBadge"></span>
+      <button id="langToggle" class="ghost-btn" type="button">한국어</button>
+      <button id="resetDemo" class="ghost-btn" type="button" data-i18n="resetDemo"></button>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button class="tab" type="button" role="tab" data-view="build" data-i18n="tabBuild"></button>
+    <button class="tab" type="button" role="tab" data-view="campaign" data-i18n="tabCampaign"></button>
+    <button class="tab" type="button" role="tab" data-view="assistant" data-i18n="tabAssistant"></button>
+    <button class="tab" type="button" role="tab" data-view="model" data-i18n="tabModel"></button>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============================ VIEW 1 · CAMPAIGN STUDIO ============================ -->
+  <section id="view-build" class="view" data-view="build">
+    <div class="studio-grid">
+      <div class="studio-left">
+
+        <div class="card note-card">
+          <div class="card-head">
+            <h2 data-i18n="stepNoteTitle"></h2>
+            <p class="muted" data-i18n="stepNoteSub"></p>
+          </div>
+          <textarea id="noteInput" rows="4" data-i18n-ph="notePlaceholder" spellcheck="false"></textarea>
+          <div class="row wrap note-row">
+            <button id="analyzeBtn" class="btn primary" type="button" data-i18n="analyzeBtn"></button>
+            <span class="muted small" data-i18n="samplesLabel"></span>
+            <div id="sampleChips" class="chips"></div>
+          </div>
+          <div id="extractPanel" class="extract-panel"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2 data-i18n="detailsTitle"></h2>
+          </div>
+          <div class="form-grid">
+            <label class="field"><span data-i18n="fPetName"></span><input id="fPetName" type="text" maxlength="24" autocomplete="off"></label>
+            <label class="field"><span data-i18n="fSpecies"></span>
+              <select id="fSpecies">
+                <option value="dog" data-i18n="speciesDog"></option>
+                <option value="cat" data-i18n="speciesCat"></option>
+              </select>
+            </label>
+            <label class="field"><span data-i18n="fNeed"></span>
+              <select id="fNeed">
+                <option value="food" data-i18n="needFood"></option>
+                <option value="vaccination" data-i18n="needVaccination"></option>
+                <option value="vet" data-i18n="needVet"></option>
+                <option value="spay" data-i18n="needSpay"></option>
+                <option value="emergency" data-i18n="needEmergency"></option>
+              </select>
+            </label>
+            <label class="field"><span data-i18n="fCount"></span><input id="fCount" type="number" min="1" max="12" step="1"></label>
+            <label class="field"><span data-i18n="fGoal"></span><input id="fGoal" type="number" min="10" max="8000" step="10"></label>
+            <label class="field"><span data-i18n="fDays"></span><input id="fDays" type="number" min="3" max="60" step="1"></label>
+            <label class="field"><span data-i18n="fUrgency"></span>
+              <select id="fUrgency">
+                <option value="0" data-i18n="urgency0"></option>
+                <option value="1" data-i18n="urgency1"></option>
+                <option value="2" data-i18n="urgency2"></option>
+              </select>
+            </label>
+            <label class="field"><span data-i18n="fShelter"></span><input id="fShelter" type="text" maxlength="40" autocomplete="off"></label>
+          </div>
+
+          <div class="boosters-head">
+            <h3 data-i18n="boostersTitle"></h3>
+            <p class="muted small" data-i18n="boostersSub"></p>
+          </div>
+          <div id="flagToggles" class="flag-grid"></div>
+
+          <div class="row wrap gen-row">
+            <button id="generateBtn" class="btn primary" type="button" data-i18n="generateBtn"></button>
+            <span class="muted small" data-i18n="generateHint"></span>
+          </div>
+        </div>
+
+        <div class="card story-card" id="storyPanel"></div>
+      </div>
+
+      <aside class="studio-right">
+        <div class="card forecast-card" id="forecastPanel"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================ VIEW 2 · DONOR PAGE ============================ -->
+  <section id="view-campaign" class="view" data-view="campaign">
+    <div class="row wrap campaign-switch">
+      <span class="muted small" data-i18n="chooseCampaign"></span>
+      <div id="campaignSwitch" class="pills"></div>
+    </div>
+    <div class="campaign-grid">
+      <div id="campaignPage" class="campaign-page"></div>
+      <aside class="donate-col">
+        <div class="card donate-card">
+          <h2 data-i18n="donateHeading"></h2>
+          <p class="muted small" data-i18n="donateSub"></p>
+          <div id="donatePresets" class="amount-grid"></div>
+          <label class="field"><span data-i18n="customAmount"></span><input id="customAmount" type="number" min="1" max="5000" step="1" inputmode="numeric"></label>
+          <label class="field"><span data-i18n="donorName"></span><input id="donorName" type="text" maxlength="30" autocomplete="off"></label>
+          <label class="field"><span data-i18n="donorMsg"></span><textarea id="donorMsg" rows="2" maxlength="140"></textarea></label>
+          <div class="row space-between donate-row">
+            <span id="donateAmountHint" class="donate-amt"></span>
+            <button id="donateBtn" class="btn primary" type="button"></button>
+          </div>
+          <div class="row space-between small guard-row">
+            <button id="spamTestBtn" class="link-btn" type="button" data-i18n="spamTestBtn"></button>
+            <span id="guardSummary" class="guard-summary"></span>
+          </div>
+        </div>
+
+        <div class="card wall-card">
+          <div class="row space-between">
+            <h3 data-i18n="wallHeading"></h3>
+            <span id="guardStats" class="guard-chip"></span>
+          </div>
+          <div id="donorWall"></div>
+        </div>
+
+        <div class="card share-card">
+          <h3 data-i18n="shareHeading"></h3>
+          <p class="muted small" data-i18n="shareSub"></p>
+          <div id="shareKitCaption" class="share-text small"></div>
+          <button id="copyShareBtn" class="btn soft" type="button" data-i18n="copyShare"></button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================ VIEW 3 · PAWDUTY ASSISTANT ============================ -->
+  <section id="view-assistant" class="view" data-view="assistant">
+    <div class="section-head">
+      <h2 data-i18n="asstTitle"></h2>
+      <p class="muted" data-i18n="asstSub"></p>
+    </div>
+    <div id="assistantStats" class="stat-grid"></div>
+    <div class="assistant-grid">
+      <div class="card">
+        <h3 data-i18n="nextTitle"></h3>
+        <div id="nextActions"></div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="thanksTitle"></h3>
+        <p class="muted small" data-i18n="thanksSub"></p>
+        <div id="thankYouPanel"></div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="digestTitle"></h3>
+        <p class="muted small" data-i18n="digestSub"></p>
+        <pre id="digestBox" class="draft-box"></pre>
+        <button id="copyDigest" class="btn soft" type="button" data-i18n="copy"></button>
+      </div>
+      <div class="card ledger-card">
+        <h3 data-i18n="ledgerTitle"></h3>
+        <div id="ledgerPanel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ VIEW 4 · MODEL & TRUST ============================ -->
+  <section id="view-model" class="view" data-view="model">
+    <div class="section-head">
+      <h2 data-i18n="modelTitle"></h2>
+      <p class="muted" data-i18n="modelSub"></p>
+    </div>
+
+    <div class="model-grid">
+      <div class="card">
+        <div id="modelMetrics"></div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="calTitle"></h3>
+        <div id="calibrationTable"></div>
+        <h3 data-i18n="weightsTitle"></h3>
+        <p class="muted small" data-i18n="weightsNote"></p>
+        <div id="weightsList"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="costTitle"></h3>
+      <p class="muted small" data-i18n="costSub"></p>
+      <div class="cost-grid">
+        <div class="cost-inputs">
+          <label class="field"><span data-i18n="cActive"></span><input id="cActive" type="number" min="10" max="100000" step="10" value="1000"></label>
+          <label class="field"><span data-i18n="cConv"></span><input id="cConv" type="number" min="0" max="100" step="0.5" value="11"></label>
+          <label class="field"><span data-i18n="cAvg"></span><input id="cAvg" type="number" min="1" max="500" step="1" value="22"></label>
+          <label class="field"><span data-i18n="cMatch"></span><input id="cMatch" type="number" min="0" max="200" step="5" value="15"></label>
+          <label class="field"><span data-i18n="cPrem"></span><input id="cPrem" type="number" min="0" max="100" step="1" value="4"></label>
+          <label class="check-field"><input id="cLlm" type="checkbox"> <span data-i18n="cLlm"></span></label>
+        </div>
+        <div id="costOutputs" class="cost-outputs"></div>
+      </div>
+      <p class="muted small" data-i18n="costFootnote"></p>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="flowTitle"></h3>
+      <div id="fundFlow" class="flow"></div>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="disclosureTitle"></h3>
+      <p class="muted" data-i18n="disclosureLead"></p>
+      <ul id="disclosureList" class="disc-list"></ul>
+      <h3 data-i18n="simTitle"></h3>
+      <ul id="simList" class="disc-list"></ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="muted small" data-i18n="footerNote"></p>
+</footer>
+
+<!-- Simulated checkout modal -->
+<div id="checkoutModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="checkoutTitleEl">
+  <div class="modal-card">
+    <h3 id="checkoutTitleEl" data-i18n="checkoutTitle"></h3>
+    <div id="checkoutSummary"></div>
+    <p class="muted small" data-i18n="checkoutNote"></p>
+    <div class="row end">
+      <button id="cancelDonate" class="btn ghost" type="button" data-i18n="cancel"></button>
+      <button id="confirmDonate" class="btn primary" type="button" data-i18n="confirm"></button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="app/model_weights.js"></script>
+<script src="app/i18n.js"></script>
+<script src="app/model.js"></script>
+<script src="app/seed.js"></script>
+<script src="app/engine.js"></script>
+<script src="app/main.js"></script>
+</body>
+</html>

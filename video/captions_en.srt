@@ -1,0 +1,139 @@
+1
+00:00:00,450 --> 00:00:02,740
+Every rescue begins with a messy note.
+
+2
+00:00:02,740 --> 00:00:06,860
+PawBridge AI turns it into a funded campaign in 60 seconds.
+
+3
+00:00:06,860 --> 00:00:09,550
+Our entry for PetFinder.my · AI Fur Good.
+
+4
+00:00:10,300 --> 00:00:15,840
+PetFinder.my lists 230,000+ animals and celebrates 89,000 adoptions.
+
+5
+00:00:15,840 --> 00:00:18,170
+Yet the other half of rescue is money.
+
+6
+00:00:18,170 --> 00:00:20,600
+A lonely “Donate Now” button tells a stranger nothing.
+
+7
+00:00:21,350 --> 00:00:22,810
+Campaign Studio.
+
+8
+00:00:22,810 --> 00:00:25,870
+A rescuer types what she saw — in English or Korean.
+
+9
+00:00:25,870 --> 00:00:31,780
+The parser extracts animal, need, urgency, goal and window in under 1 ms.
+
+10
+00:00:31,780 --> 00:00:34,220
+One tap drafts the story, budget and caption.
+
+11
+00:00:34,970 --> 00:00:40,830
+Every draft uses only the facts she entered, is labelled “AI draft”, and a human reviews it.
+
+12
+00:00:40,830 --> 00:00:44,630
+The same facts become a story in English, Bahasa Melayu and Korean.
+
+13
+00:00:45,380 --> 00:00:46,830
+Now the forecast.
+
+14
+00:00:46,830 --> 00:00:53,290
+PawBridge Lite predicts the chance of reaching the goal: 65%, with RM 416 expected.
+
+15
+00:00:53,290 --> 00:00:57,620
+Each one-tap fix re-runs the model: sponsor match, 82%.
+
+16
+00:00:57,620 --> 00:01:00,600
+Share plan, 90%. Evening launch, 93%.
+
+17
+00:01:01,350 --> 00:01:05,040
+On the donor page, RM 10 means one day of medication.
+
+18
+00:01:05,040 --> 00:01:10,140
+A simulated checkout adds a 2× sponsor match: a RM 10 gift becomes RM 20.
+
+19
+00:01:10,140 --> 00:01:13,630
+Total raised climbs to RM 157; the match pool drops to RM 90.
+
+20
+00:01:14,380 --> 00:01:18,630
+Now a spam attack: Kindness Guard spots the link and spam words,
+
+21
+00:01:18,630 --> 00:01:22,310
+holds the gift with reason codes, and keeps it out of the totals.
+
+22
+00:01:22,310 --> 00:01:24,690
+The wall shows why; the total does not move.
+
+23
+00:01:25,440 --> 00:01:29,530
+PawDuty reads live campaign state and returns three next actions:
+
+24
+00:01:29,530 --> 00:01:33,950
+review held gifts, push Kopi’s final stretch, apply a forecast fix.
+
+25
+00:01:33,950 --> 00:01:38,530
+It drafts a thank-you for each donor, a weekly digest, and a verified-or-held ledger.
+
+26
+00:01:39,280 --> 00:01:45,530
+The model card is public: AUC 0.789, against 0.693 for the baseline.
+
+27
+00:01:45,530 --> 00:01:51,190
+Brier 0.189 versus 0.248. Deciles and 12 coefficients explain every suggestion.
+
+28
+00:01:51,940 --> 00:01:54,970
+Operating cost? Inference runs in the browser: zero.
+
+29
+00:01:54,970 --> 00:02:03,790
+1,000 active users raise RM 2,983 a month for RM 14 of hosting: 0.47%.
+
+30
+00:02:03,790 --> 00:02:06,300
+Optional LLM polish: still under 1%.
+
+31
+00:02:07,050 --> 00:02:11,380
+Real: parsing, story drafts, three models, Kindness Guard, the ledger.
+
+32
+00:02:11,380 --> 00:02:16,070
+Synthetic or simulated: every animal, donor, amount, payment and payout.
+
+33
+00:02:16,070 --> 00:02:21,870
+Next: retrain on real outcomes with three shelter pilots.
+
+34
+00:02:21,870 --> 00:02:25,110
+PawBridge AI — a receipt for every ringgit.
+
+35
+00:02:25,110 --> 00:02:27,410
+AI voice narration · built with AI assistance.

@@ -1,0 +1,204 @@
+PawBridge AI — automated verification report
+target: http://127.0.0.1:44631/index.html
+viewport: desktop 1440x1000 + mobile 390x844 + file:// boot
+result: 197 / 197 PASS
+console errors: 0 | page errors: 0 | failed requests: 0
+
+PASS  page title mentions PawBridge  — PawBridge AI — From a rescue message to a funded campaign
+PASS  4 tabs rendered
+PASS  build tab is active by default
+PASS  demo badge says 100% synthetic
+PASS  sample note prefilled (Mochi / Shah Alam)
+PASS  extract: Species = Dog  — FROM YOUR NOTE Species Dog Animals 1 Name Mochi Needs Vet check & treatment Urgency Urgent Suggested goal RM 610 Suggest
+PASS  extract: Animals = 1  — FROM YOUR NOTE Species Dog Animals 1 Name Mochi Needs Vet check & treatment Urgency Urgent Suggested goal RM 610 Suggest
+PASS  extract: Name = Mochi  — FROM YOUR NOTE Species Dog Animals 1 Name Mochi Needs Vet check & treatment Urgency Urgent Suggested goal RM 610 Suggest
+PASS  extract: Needs = Vet check & treatment  — FROM YOUR NOTE Species Dog Animals 1 Name Mochi Needs Vet check & treatment Urgency Urgent Suggested goal RM 610 Suggest
+PASS  extract: Urgency = Urgent  — FROM YOUR NOTE Species Dog Animals 1 Name Mochi Needs Vet check & treatment Urgency Urgent Suggested goal RM 610 Suggest
+PASS  extract: Suggested goal = RM 610  — FROM YOUR NOTE Species Dog Animals 1 Name Mochi Needs Vet check & treatment Urgency Urgent Suggested goal RM 610 Suggest
+PASS  extract: Suggested days = 7 d  — FROM YOUR NOTE Species Dog Animals 1 Name Mochi Needs Vet check & treatment Urgency Urgent Suggested goal RM 610 Suggest
+PASS  extract lists matched phrases
+PASS  form pet name = Mochi
+PASS  form species = dog
+PASS  form need = vet
+PASS  form count = 1
+PASS  form goal = 610
+PASS  form days = 7
+PASS  form urgency = 2
+PASS  form shelter = Sunshine Paws Rescue
+PASS  8 booster toggles rendered
+PASS  checked boosters = micro_unit, photo_face, verified, has_story  — ['has_story', 'micro_unit', 'photo_face', 'verified']
+PASS  forecast: 65% chance  — 65%
+PASS  forecast: expected raised RM 416  — RM 416
+PASS  forecast: per 100 shares RM 423  — RM 423
+PASS  forecast: band = Promising
+PASS  forecast: 4 suggestions  — 4
+PASS  suggestion #1 = sponsor match (+17 pts)  — ↑ Sponsor match fund active (+17 pts) Apply
+PASS  suggestion #4 = lower goal to RM 550  — ↑ Sponsor match fund active (+17 pts) Apply | ↑ Rescuer shares to 3 chats / groups (+14 pts) Apply | ↑ Launch between 6–10 pm (+8.2 pts) Apply | ↑ Lower goal to RM 550 (+3.4 pts) Apply
+PASS  forecast footnote cites AUC 0.789 / Brier 0.189
+PASS  forecast: 6 driver rows  — 6
+PASS  driver #1 = goal amount -19 pts  — Goal amount (RM 610) −19 pts
+PASS  story title generated (EN)  — Help Mochi get the vet care this puppy needs
+PASS  story has 3 paragraphs
+PASS  story mentions RM610, vet check, verified rescuer
+PASS  story caption has days-left and micro-unit
+PASS  story facts line present
+PASS  BM story title  — Bantu Mochi dapatkan rawatan veterinar
+PASS  BM caption generated
+PASS  KO story title  — Mochi의 병원 치료, 함께해주세요
+PASS  KO caption generated
+PASS  back to EN story
+PASS  copy story button confirms  — Copied ✓
+PASS  copy story toast shown  — Copied ✓
+PASS  copy caption button confirms
+PASS  html lang = ko
+PASS  KO tab label  — 1 · 캠페인 스튜디오
+PASS  KO forecast heading
+PASS  KO analyze button
+PASS  KO suggestion label
+PASS  forecast value unchanged in KO
+PASS  html lang back to en
+PASS  EN tab label restored
+PASS  apply match fund -> 82%  — 82%
+PASS  match_fund checkbox now checked
+PASS  apply toast shown  — Applied — forecast updated.
+PASS  match suggestion disappears after apply
+PASS  exp. raised updates to RM 498  — RM 498
+PASS  apply share plan -> 90%  — 90%
+PASS  share_plan checkbox checked
+PASS  apply evening post -> 93%  — 93%
+PASS  remaining suggestion is a goal cut
+PASS  donor page title = Mochi story
+PASS  donor page badges: verified + urgent + 5 days left
+PASS  raised RM 137 of RM 610
+PASS  progress = 22%  — 22
+PASS  9 donors shown
+PASS  match banner appears after sponsor match applied  — 🎁 Sponsor match active: every gift matched 2× up to RM 100 — PawBank Community Fund (simulated)
+PASS  budget: 3 line items + total row  — 4
+PASS  budget line items RM 214 / 275 / 121  — ['Consultation & exam\t35%\tRM 214', 'Treatment & medicine\t45%\tRM 275', 'X-ray / lab tests\t20%\tRM 121', 'Total to the animals\t\tRM 610']
+PASS  budget sums to RM 610  — Total to the animals		RM 610
+PASS  donor wall: 9 seeded gifts
+PASS  Kindness Guard: 9 verified · 0 held  — 9 verified · 0 held for review
+PASS  preset RM 10 selected & donate button label  — RM 10 — one day of medication
+PASS  custom amount RM 12 -> share-of-vet-bill meaning  — RM 12 — a share of the vet bill
+PASS  custom amount updates donate button
+PASS  empty name -> toast, modal stays hidden  — Please enter your name (or “Anonymous”).
+PASS  checkout modal opens
+PASS  checkout summary: gift RM 10, match +RM 10, total RM 20  — Campaign Mochi Your gift RM 10 Sponsor match + RM 10 Total to the animals RM 20
+PASS  cancel closes modal and changes nothing
+PASS  after gift: raised RM 157 (incl. RM 10 match)  — RM 157
+PASS  after gift: 10 verified · 0 held  — 10 verified · 0 held for review
+PASS  wall top item = Nur Aina with +RM 10 matched  — N Nur Aina RM 10 +RM 10 matched just now “Get well soon Mochi!” Verified one day of medication
+PASS  thank-you toast  — Thank you, Nur Aina! Your gift is on the ledger (simulated).
+PASS  match pool reduced to RM 90
+PASS  donor message cleared after gift
+PASS  spam test fills PromoBot + message + RM 5
+PASS  spam gift held: 10 verified · 1 held  — 10 verified · 1 held for review
+PASS  spam gift does not change total
+PASS  held toast  — Kindness Guard held this gift for review — it is not counted yet.
+PASS  1 held wall item shown
+PASS  held item lists reasons (link, spam words)  — P PromoBot RM 5 just now “WIN a free prize now!!! Click here www.claim-now.example” Held Held — contains a link, spam words
+PASS  duplicate gift held: 10 verified · 2 held  — 10 verified · 2 held for review
+PASS  duplicate does not change total
+PASS  duplicate reason shown  — N Nur Aina RM 5 just now “Get well soon Mochi!” Held Held — duplicate message
+PASS  copy share caption from donor page  — Copied ✓
+PASS  Luna campaign title  — Help Luna and 3 kittens get their first vaccines
+PASS  Luna raised RM 142, 8 donors
+PASS  Luna match banner = The Purrfect Café up to RM 80
+PASS  Luna preset meaning = the first vaccine dose
+PASS  Kopi raised RM 276, 15 donors, 2 days left
+PASS  Kopi has no match banner
+PASS  stat: 3 active campaigns
+PASS  stat: total raised RM 575  — RM 575
+PASS  stat: 33 verified donors  — 33
+PASS  stat: avg odds is a percent  — 83%
+PASS  3 next actions  — 3
+PASS  action: review 2 held gifts  — ['Review 2 held gift(s) in Kindness Guard', 'Final stretch for Kopi: 92% funded, 2 days left', 'Apply one forecast fix to Mochi (+3 pts)']
+PASS  action: final stretch for Kopi  — ['Review 2 held gift(s) in Kindness Guard', 'Final stretch for Kopi: 92% funded, 2 days left', 'Apply one forecast fix to Mochi (+3 pts)']
+PASS  action: apply a forecast fix to Mochi  — ['Review 2 held gift(s) in Kindness Guard', 'Final stretch for Kopi: 92% funded, 2 days left', 'Apply one forecast fix to Mochi (+3 pts)']
+PASS  4 thank-you drafts  — 4
+PASS  latest draft = Nur Aina, RM10, Mochi  — Nur Aina RM 10 · Mochi · just now Hi Nur Aina,  Thank you so much for your RM10 gift to Mochi. one day of medication — Mochi is on
+PASS  draft body mentions meaning + shelter
+PASS  latest draft highlighted as fresh
+PASS  copy thank-you draft  — Copied ✓
+PASS  digest: weekly impact with RM 575 & 33 donors  — 🐾 PawBridge weekly impact | • 30 verified gifts this week · RM520 from 30 donors | • RM575 raised in total · 33 donors · 3 active campaigns | • Mochi: RM157 of RM610 
+PASS  digest: 2 held gifts line
+PASS  ledger shows 12 recent rows  — 12
+PASS  ledger has 7 columns
+PASS  ledger row 1 = Nur Aina (held duplicate)  — just now Nur Aina Mochi RM 5 — Held duplicate message
+PASS  ledger row 3 = Nur Aina (verified, +RM 10 match)  — just now Nur Aina Mochi RM 10 +RM 10 Verified one day of medication
+PASS  ledger contains PromoBot held row
+PASS  next actions have CTA buttons  — 3
+PASS  metric present: 0.789
+PASS  metric present: 0.693
+PASS  metric present: 71.3%
+PASS  metric present: 0.189
+PASS  metric present: 0.248
+PASS  metric present: 0.349
+PASS  metric present: RM 92
+PASS  metric present: RM 121
+PASS  metric present: 0.393
+PASS  metric present: RM 70
+PASS  metric present: 4,800 / 1,200
+PASS  12 metric cards
+PASS  calibration table: 10 decile rows
+PASS  calibration row 1: 10.0% -> 5.8% (n 120)  — 10.0%	5.8%	120
+PASS  weights: 12 coefficient rows
+PASS  top weight = match_fund +0.89  — match_fund +0.89
+PASS  bottom weight = log_goal -0.90  — log_goal −0.90
+PASS  6 AI-disclosure items
+PASS  disclosure mentions AI coding assistant
+PASS  3 simulated-vs-real items
+PASS  fund flow has 5 steps
+PASS  fund flow includes PetFinder.my payment gateway
+PASS  cost default: funds RM 2,983  — RM 2,983
+PASS  cost default: total RM 14.00  — RM 14.00
+PASS  cost default: RM 0.47 per RM 100  — RM 0.47
+PASS  cost default: 0.47% of funds  — 0.47%
+PASS  cost breakdown: inference RM 0.00
+PASS  LLM polish on -> cost RM 21.00  — RM 21.00
+PASS  LLM polish on -> ratio 0.70%  — 0.70%
+PASS  2,000 users -> funds RM 5,966  — RM 5,966
+PASS  2,000 users -> cost stays RM 14.00  — RM 14.00
+PASS  2,000 users -> ratio 0.23%  — 0.23%
+PASS  view persists after reload (model tab active)
+PASS  gifts persist after reload (10 verified · 2 held)  — 10 verified · 2 held for review
+PASS  raised RM 157 persists after reload
+PASS  forecast 93% persists after reload  — 93%
+PASS  reset arms on first click  — Click again to reset
+PASS  reset toast  — Demo reset to the starting sample.
+PASS  reset returns to build view & 65%  — 65%
+PASS  reset un-checks match_fund
+PASS  reset restores 9 verified · 0 held & RM 137
+PASS  sample 2: pet name 루나  — 루나
+PASS  sample 2: species cat, need vaccination, count 3
+PASS  sample 2: goal RM 500, days 14, urgency 1
+PASS  sample 2: has_story unchecked until generated
+PASS  sample 2: story panel shows empty hint
+PASS  sample 2: story suggestion offered
+PASS  sample 2: extract shows Cat / 3 / 예방접종
+PASS  sample 2: generate -> EN story title  — Help 루나 and 3 kittens get their first vaccines
+PASS  sample 2: generate adds the story boost (36% -> 52%)  — (36, 52)
+PASS  sample 2: KO story title  — 루나와 아기 고양이 3마리의 첫 예방접종을 도와주세요
+PASS  sample 2: draft pill renamed to 루나  — 루나 · Your draft
+PASS  sample 2: donor page title for 루나  — Help 루나 and 3 kittens get their first vaccines
+PASS  sample 2: new pet identity resets the draft ledger  — RM 0 raised of RM 500
+0% · 0 donors
+PASS  screenshot saved: 01_studio_forecast_desktop.png  — 341591 bytes
+PASS  screenshot saved: 02_donor_page_desktop.png  — 334914 bytes
+PASS  screenshot saved: 03_pawduty_assistant_desktop.png  — 340845 bytes
+PASS  screenshot saved: 04_model_trust_desktop.png  — 336549 bytes
+PASS  screenshot saved: 05_studio_korean_desktop.png  — 356209 bytes
+PASS  screenshot saved: 06_studio_mobile.png  — 929009 bytes
+PASS  screenshot saved: 07_donor_page_mobile.png  — 723985 bytes
+PASS  mobile: forecast renders 65%  — 65%
+PASS  mobile build: no horizontal overflow (390 <= 390)
+PASS  mobile campaign: no horizontal overflow (390 <= 390)
+PASS  mobile assistant: no horizontal overflow (390 <= 390)
+PASS  mobile model: no horizontal overflow (390 <= 390)
+PASS  mobile: campaign title visible
+PASS  mobile: donate button visible
+PASS  file://: forecast renders 65%  — 65%
+PASS  file://: story title rendered
+PASS  console errors == 0
+PASS  page errors == 0
+PASS  failed network requests == 0

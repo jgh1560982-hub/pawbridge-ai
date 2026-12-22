@@ -1,0 +1,9 @@
+# python / editor / os
+__pycache__/
+*.pyc
+.DS_Store
+.Thumbs.db
+
+# internal working notes and upload evidence (not part of the public repo)
+진행상태_20261222.md
+증빙/
