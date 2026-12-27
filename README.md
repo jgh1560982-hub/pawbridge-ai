@@ -98,6 +98,7 @@ Covered: first-screen parsing & forecast values, story generation and EN/BM/KO t
 
 | File | View |
 | --- | --- |
+| `screens/00_cover_560x280.png` | Kaggle Writeup card / thumbnail (560×280) |
 | `screens/01_studio_forecast_desktop.png` | Campaign Studio + Success Forecast + AI story draft |
 | `screens/02_donor_page_desktop.png` | Donor page with matched gift, held spam gift, Kindness Guard |
 | `screens/03_pawduty_assistant_desktop.png` | PawDuty assistant (actions, drafts, digest, ledger) |
