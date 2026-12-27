@@ -2,7 +2,7 @@
 
 A working local prototype for **PetFinder.my - AI Fur Good** (Kaggle Research Hackathon, $50,000, deadline **2027-02-28 23:59 UTC / 2027-03-01 08:59 KST**).
 
-**Links (prepared 2026-12-22):** Live demo — https://jgh1560982-hub.github.io/pawbridge-ai/ *(HTTP 404 until the public repo is created and `deploy_all_3_github_pages.sh` is run)* · Code — https://github.com/jgh1560982-hub/pawbridge-ai *(HTTP 404 until the repo is created)* · Demo video — https://youtu.be/lK2FziOIyM4 *(YouTube, Unlisted as of upload — switch to Public before submitting)* · Kaggle Notebook — pending (local file: `notebook/pawbridge_ai_modeling.ipynb`)
+**Links:** Live demo — https://jgh1560982-hub.github.io/pawbridge-ai/ · Code — https://github.com/jgh1560982-hub/pawbridge-ai · Kaggle Notebook — https://www.kaggle.com/code/gyeonghakjeong/pawbridge-ai-modeling-calibration-costs · Demo video (2:27) — https://youtu.be/lK2FziOIyM4
 
 - Category targets: **Main Track**, **Budget Deployment Award** (near-zero inference/hosting cost), Community Engagement Award (verified shares + Kindness Guard), Premium Feature Award (RM 5 celebration pages).
 - 100% synthetic data. All payments, payouts, matches and accounts are simulated and labelled as such in the app. No network calls, no analytics, no login, no PetFinder.my scraping.
@@ -52,10 +52,10 @@ PetFinder_PawBridge_AI/
 │   ├── verify.py                  Playwright end-to-end verification + screenshot capture
 │   └── last_report.txt            latest run (197/197 PASS)
 ├── notebook/
-│   └── pawbridge_ai_modeling.ipynb  public Kaggle Notebook draft (not yet published on Kaggle)
+│   └── pawbridge_ai_modeling.ipynb  source of the public Kaggle Notebook (link above)
 ├── screens/                       01–07 product screenshots (desktop + mobile + KO)
 ├── video/                         PawBridge_AI_demo_1080p.mp4 (2:27) + captions_en.srt + contact sheet
-├── WRITEUP_DRAFT_EN.md            Kaggle Writeup draft (1,278 words ≤ 1,500)
+├── WRITEUP_DRAFT_EN.md            Kaggle Writeup (1,347 words ≤ 1,500, all four links filled)
 ├── README.md
 └── LICENSE                        MIT
 ```
@@ -112,10 +112,16 @@ Covered: first-screen parsing & forecast values, story generation and EN/BM/KO t
 - **Real computations** — note parsing, template story generation, the three ML models + counterfactuals, Kindness Guard scoring, budget arithmetic, ledger, cost calculator.
 - **AI use** — the story generator is deterministic template NLG on-device (no external LLM call). This prototype and its Writeup were drafted with the help of an AI coding assistant, then reviewed and tested by the entrant (consistent with Kaggle staff guidance in Discussion #768803).
 
-## Next steps to submit (not done in this prototype)
+## Submission status (2026-12-27)
 
-1. Create the public repo `jgh1560982-hub/pawbridge-ai` at github.com/new (Public, no README) and run `../deploy_all_3_github_pages.sh` → pushes this folder and turns on GitHub Pages at https://jgh1560982-hub.github.io/pawbridge-ai/ (prepared; HTTP 404 until then).
-2. Keep the demo online through judging (GitHub Pages does this once step 1 is done).
-3. Publish `notebook/pawbridge_ai_modeling.ipynb` as a public Kaggle Notebook (run end-to-end with Project Files) and paste its URL into the `Kaggle Notebook` slot in `WRITEUP_DRAFT_EN.md`.
-4. Demo video: uploaded 2026-12-22 as Unlisted → https://youtu.be/lK2FziOIyM4 — switch it to Public before submitting.
-5. The Video / Live demo / Code links in `WRITEUP_DRAFT_EN.md` are filled in; after the Kaggle Notebook URL is added, paste the Writeup (≤ 1,500 words), attach the media gallery, and submit.
+- **Public repo:** https://github.com/jgh1560982-hub/pawbridge-ai — `main` and `gh-pages` branches; GitHub Pages builds from `gh-pages`.
+- **Live demo (GitHub Pages):** https://jgh1560982-hub.github.io/pawbridge-ai/ — HTTP 200. Keep the repo public through judging.
+- **Public Kaggle Notebook** (version 1, run end-to-end on Kaggle — 23.7 s, successful): https://www.kaggle.com/code/gyeonghakjeong/pawbridge-ai-modeling-calibration-costs
+- **Demo video** (2:27, Public on YouTube): https://youtu.be/lK2FziOIyM4
+- **Writeup:** `WRITEUP_DRAFT_EN.md` — all four links filled, ≤ 1,500 words.
+- **Remaining:** submit the Writeup on Kaggle (competition → Writeups → Submit) and attach the Media Gallery (cover image + `screens/01–04`).
+
+## License
+
+- **Code** — MIT (see `LICENSE`).
+- **Documentation** (this README, the Writeup, notebook narrative and screenshots) — CC BY 4.0.

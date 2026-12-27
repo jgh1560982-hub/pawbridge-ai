@@ -1,11 +1,9 @@
 # PawBridge AI — From a Rescue Message to a Funded Campaign in 60 Seconds
 
-**PetFinder.my - AI Fur Good · Project Writeup (draft, ≤1,500 words)**
+**PetFinder.my - AI Fur Good · Project Writeup**
 
 - Target awards: Main Track · **Budget Deployment** (near-zero cost) · Community Engagement · Premium Feature
-- Live demo: https://jgh1560982-hub.github.io/pawbridge-ai/ · Code: https://github.com/jgh1560982-hub/pawbridge-ai · Kaggle Notebook: `[TO ADD — Kaggle 게시 후 URL]` · Video (≤3 min): https://youtu.be/lK2FziOIyM4
-
-<!-- URL 상태 (2026-12-22 20:25 KST): GitHub 저장소 https://github.com/jgh1560982-hub/pawbridge-ai 와 라이브 데모 https://jgh1560982-hub.github.io/pawbridge-ai/ 는 아직 게시 전(HTTP 404)입니다 — 저장소를 아직 만들지 않았기 때문이며, github.com/new 에서 Public 저장소 `pawbridge-ai` 를 만든 뒤 `downloads/2026-12-22/deploy_all_3_github_pages.sh` 를 실행하면 라이브로 올라갑니다. 영상 https://youtu.be/lK2FziOIyM4 는 2026-12-22 20:13 KST에 유튜브 일부 공개(Unlisted)로 업로드됨 — 제출 전 Public 전환 필요. Kaggle Notebook 은 로컬 `notebook/pawbridge_ai_modeling.ipynb` 에만 있고 아직 Kaggle 에 게시하지 않았습니다. -->
+- Live demo: https://jgh1560982-hub.github.io/pawbridge-ai/ · Code: https://github.com/jgh1560982-hub/pawbridge-ai · Kaggle Notebook: https://www.kaggle.com/code/gyeonghakjeong/pawbridge-ai-modeling-calibration-costs · Video (≤3 min): https://youtu.be/lK2FziOIyM4
 
 ## 1. The problem
 
